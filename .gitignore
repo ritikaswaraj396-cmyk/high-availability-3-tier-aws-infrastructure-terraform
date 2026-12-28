@@ -1,7 +1,9 @@
 .terraform/
 *.tfstate
 *.tfstate.*
+*.tfvars
+*.tfvars.json
 *.tfplan
-.env
-terraform.tfvars
+*.pem
+id_rsa
 crash.log
